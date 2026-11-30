@@ -33,7 +33,8 @@ LABEL org.opencontainers.image.title="Stirling-PDF" \
       io.daemonless.packages="${PACKAGES}"
 
 # Install Java runtime
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*

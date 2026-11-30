@@ -25,7 +25,8 @@ LABEL org.opencontainers.image.title="Stirling-PDF" \
       io.daemonless.pkg-name="${PKG_NAME}"
 
 # Install stirling-pdf (pulls in openjdk25 as dependency)
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PKG_NAME} && \
     mkdir -p /app && \
     pkg query '%v' ${PKG_NAME} > /app/version && \
