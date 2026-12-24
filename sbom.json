@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23T14:10:30Z",
+  "generated": "2026-12-24T23:49:44Z",
   "image": "stirling-pdf",
   "tags": {
     "latest": {
-      "app_version": "3.6.2",
+      "app_version": "3.6.3",
       "arch": "amd64",
-      "generated": "2026-12-18T15:43:46Z",
+      "generated": "2026-12-24T23:48:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -802,51 +802,6 @@
             "version": "2.2.2"
           },
           {
-            "name": "com.stirling:jpdfium",
-            "purl": "",
-            "version": "1.3.3"
-          },
-          {
-            "name": "com.stirling:jpdfium-natives-darwin-arm64",
-            "purl": "",
-            "version": "1.3.3"
-          },
-          {
-            "name": "com.stirling:jpdfium-natives-darwin-x64",
-            "purl": "",
-            "version": "1.3.3"
-          },
-          {
-            "name": "com.stirling:jpdfium-natives-linux-arm64",
-            "purl": "",
-            "version": "1.3.3"
-          },
-          {
-            "name": "com.stirling:jpdfium-natives-linux-musl-arm64",
-            "purl": "",
-            "version": "1.3.3"
-          },
-          {
-            "name": "com.stirling:jpdfium-natives-linux-musl-x64",
-            "purl": "",
-            "version": "1.3.3"
-          },
-          {
-            "name": "com.stirling:jpdfium-natives-linux-x64",
-            "purl": "",
-            "version": "1.3.3"
-          },
-          {
-            "name": "com.stirling:jpdfium-natives-windows-arm64",
-            "purl": "",
-            "version": "1.3.3"
-          },
-          {
-            "name": "com.stirling:jpdfium-natives-windows-x64",
-            "purl": "",
-            "version": "1.3.3"
-          },
-          {
             "name": "com.sun.activation:jakarta.activation",
             "purl": "",
             "version": "1.2.2"
@@ -950,6 +905,11 @@
             "name": "de.rototor.pdfbox:graphics2d",
             "purl": "",
             "version": "3.0.5"
+          },
+          {
+            "name": "io.github.mullerhai:javacpp",
+            "purl": "",
+            "version": "1.5.14-GA-1.0"
           },
           {
             "name": "io.github.pixee:java-security-toolkit",
@@ -1147,11 +1107,6 @@
             "version": "3.0.8"
           },
           {
-            "name": "org.apache.pdfbox:preflight",
-            "purl": "",
-            "version": "3.0.8"
-          },
-          {
             "name": "org.apache.pdfbox:xmpbox",
             "purl": "",
             "version": "3.0.8"
@@ -1300,6 +1255,21 @@
             "name": "org.brotli:dec",
             "purl": "",
             "version": "0.1.2"
+          },
+          {
+            "name": "org.bytedeco:javacpp",
+            "purl": "",
+            "version": "1.5.14"
+          },
+          {
+            "name": "org.bytedeco:leptonica",
+            "purl": "",
+            "version": "1.87.0-1.5.14"
+          },
+          {
+            "name": "org.bytedeco:tesseract",
+            "purl": "",
+            "version": "5.5.3-1.5.14"
           },
           {
             "name": "org.commonmark:commonmark",
@@ -1874,19 +1844,19 @@
         "dotnet": 0,
         "freebsd": 91,
         "go": 0,
-        "java": 239,
+        "java": 233,
         "node": 0,
         "php": 0,
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 331
+        "total": 325
       }
     },
     "pkg-latest": {
       "app_version": "3.6.2",
       "arch": "amd64",
-      "generated": "2026-12-23T14:04:53Z",
+      "generated": "2026-12-24T23:38:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
