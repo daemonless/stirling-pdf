@@ -3,7 +3,7 @@ name: stirling-pdf
 x-daemonless:
   title: "Stirling-PDF"
   icon: ":material-file-pdf-box:"
-  category: "Utilities"
+  category: "Productivity & Docs"
   description: "Locally hosted web application for performing various operations on PDF files — merge, split, compress, convert, OCR, and more."
   upstream_url: "https://github.com/Stirling-Tools/Stirling-PDF"
   web_url: "https://www.stirlingpdf.com/"
